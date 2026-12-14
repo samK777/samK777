@@ -206,7 +206,7 @@ class Samriddhi:
 ### Have an interesting idea? Let's build something.
 
 I'm open to **AI/ML Engineering Internships, Software Engineering Internships, research collaborations and open-source opportunities.**
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:Samriddhikapoor05@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-ME-C4B5FD?style=for-the-badge&logo=gmail&logoColor=211A35&labelColor=211A35"/>
 </a>
 \<a href="[https://www.linkedin.com/in/samriddhi-kapoor-samk/](https://www.linkedin.com/in/samriddhi-kapoor-samk/)">   \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S%20CONNECT-LinkedIn-C4B5FD?style=for-the-badge&logo=linkedin&logoColor=211A35&labelColor=211A35"/> \</a> \<a href="[https://github.com/samK777](https://github.com/samK777)">   \<img src="[https://img.shields.io/badge/EXPLORE%20MY%20WORK-GitHub-9B7EBD?style=for-the-badge&logo=github&logoColor=white&labelColor=211A35](https://img.shields.io/badge/EXPLORE%20MY%20WORK-GitHub-9B7EBD?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=211A35)"/> \</a>
